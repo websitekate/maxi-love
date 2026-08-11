@@ -9,12 +9,12 @@
 ```js
 const SITE_CONFIG = {
   name: 'Макси',
-  relationshipStartDate: 'YYYY-MM-DD',
+  relationshipStartDate: '2025-10-12',
   storagePrefix: 'maxi-little-world-v1'
 };
 ```
 
-Замените `relationshipStartDate` на настоящую дату в формате `YYYY-MM-DD`, когда она будет известна.
+Дата счётчика отношений уже установлена на 12 октября 2025 года. Вопросные разделы работают в формате «прочитать → Далее» и не требуют письменных ответов.
 
 ## Деплой на GitHub Pages
 
